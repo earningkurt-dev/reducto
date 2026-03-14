@@ -1,0 +1,44 @@
+/* Page background */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6fb;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+/* Name */
+h1 {
+    color: #2c3e50;
+    margin-top: 40px;
+    font-size: 40px;
+}
+
+/* Quote */
+h3 {
+    color: #555;
+    width: 60%;
+    margin: auto;
+    margin-top: 10px;
+}
+
+/* Section title */
+h2 {
+    margin-top: 40px;
+    color: #4a6cf7;
+}
+
+/* List */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background: white;
+    width: 200px;
+    margin: 10px auto;
+    padding: 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
